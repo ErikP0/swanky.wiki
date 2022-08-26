@@ -5,3 +5,4 @@ Line 3 & 4 are switched because we think that is a mistake in the algorithm, and
 
 - New algorithm to reduce a polynomial in a field GF(2<sup>k</sup>) with irreducible polynomial p<sub>k</sub>, for any k & p<sub>k</sub>.
 
+- Created benchmarks with TCP connections and overhead reports
